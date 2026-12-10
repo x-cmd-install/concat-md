@@ -24,6 +24,16 @@ x install concat-md
 | Markdown | 0 | 1,447 | 1,072 | 25 |
 | Text | 0 | 96 | 78 | 9 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **2.1 / 10**
+
+评分最低的几项:
+
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (1/10) — Found 4/24 approved changesets -- score normalized to 1
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/ozum/concat-md>
@@ -41,12 +51,12 @@ x install concat-md
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -57,4 +67,4 @@ concat-md 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T13:00:42Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:40:12Z._
